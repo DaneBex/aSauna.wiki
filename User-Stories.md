@@ -13,21 +13,21 @@
 * While on any page of the site: I can log out of my account and be redirected to a login page
 
 # Projects
-* As a logged in user, I want to be able to create new pictures.
+* As a logged in user, I want to be able to create new projects.
 * When I click the create project I can write and submit a new project.
 
 ## Viewing Projects
-* As a logged in user, I want to be able to view a selection of my projects
+* As a logged in user, I want to be able to view a selection of my projects in the nav bar and the homepage.
 
 ## Updating Projects
-* As a logged in user, I want to be able to edit my projects by clicking an Edit button associated with the project on the project page
+* As a logged in user, I want to be able to edit my projects by clicking an Edit button associated with the project on top of the project page
 
 ## Deleting Projects
-* As a logged in user, I want to be able to delete my projects by clicking a Delete button associated with the project
+* As a logged in user, I want to be able to delete my projects by clicking a Delete button associated with the project on top of the page
 
 # Profile
 * I would like to create a profile when I sign up
-* As a logged in User I want to be able to update my profiles profile picture, username, preferred background color, and about me information
+* As a logged in User I want to be able to update my profiles profile picture, username, preferred background color, and about me information when I click on my profile picture at the top of the page
 
 # Tasks
 * As a logged in user, I want to be able to post new tasks on my projects
@@ -37,19 +37,16 @@
 * When I click on a single task, I want to be presented a modal explaining details about the task
 
 ## Updating tasks
-* When viewing the details of the task I want the option of updating the name of a task by clicking the current name of the task in the details.
+* When viewing the details of the task I want the option of updating the name of a task by clicking the current name of the task in the details and writing the new name.
 
 ## Deleting tasks
-* As a logged-in user, I want to be able to delete my tasks by clicking a Delete button associated with the task anywhere that my task appears.
+* As a logged-in user, I want to be able to delete my tasks by clicking a Delete button associated with the task anywhere that my task appears. I also want to be able to delete a task by editing the name of a task to something blank.
 
 # Comments
 * As a logged-in user, I want to be able to post new comments in the details portion of each task.
 
 ## Viewing comments
 * As a logged in user, I want to be able to view a selection of the comments related to that task
-
-## Updating comments
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment anywhere that my comment appears.
 
 ## Deleting comments
 * As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the comment anywhere that my comment appears.
